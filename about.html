@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About Us | Choice Christian Academy</title>
+
+    <meta
+      name="description"
+      content="Learn about Choice Christian Academy, our mission, vision, Christian values and commitment to quality education in Liberia."
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      /* ABOUT PAGE STYLES */
+
+      .page-banner {
+        background: linear-gradient(135deg, #650810, #a10f1d);
+        color: white;
+        text-align: center;
+        padding: 85px 20px;
+      }
+
+      .page-banner h1 {
+        font-size: 45px;
+        margin-bottom: 15px;
+      }
+
+      .page-banner p {
+        color: #f5dddd;
+        font-size: 16px;
+      }
+
+      .breadcrumb {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #e8c36a;
+      }
+
+      .breadcrumb a {
+        color: white;
+      }
+
+      .about-intro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 55px;
+      }
+
+      /* SCHOOL BUILDING PHOTOGRAPH */
+
+      .about-photo {
+        width: 100%;
+        height: 380px;
+        overflow: hidden;
+        background: #f5eeee;
+        border-radius: 10px;
+        border-bottom: 5px solid #c9a227;
+      }
+
+      .about-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .about-text h2 {
+        font-size: 34px;
+        color: #850d16;
+        margin-bottom: 20px;
+      }
+
+      .about-text p {
+        color: #666;
+        margin-bottom: 17px;
+        font-size: 15px;
+      }
+
+      /* PROPRIETOR SECTION */
+
+      .proprietor-section {
+        background: #f8f6f2;
+        padding: 80px 20px;
+      }
+
+      .proprietor-container {
+        max-width: 1100px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 350px 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .proprietor-photo {
+        width: 100%;
+        height: 430px;
+        overflow: hidden;
+        border-radius: 12px;
+        border-bottom: 6px solid #c9a227;
+        background: #e9e1dc;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+      }
+
+      .proprietor-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .proprietor-message .section-label {
+        color: #a10f1d;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+
+      .proprietor-message h2 {
+        color: #850d16;
+        font-size: 32px;
+        margin: 12px 0 20px;
+      }
+
+      .proprietor-message p {
+        color: #555;
+        font-size: 15px;
+        line-height: 1.9;
+        margin-bottom: 16px;
+      }
+
+      .proprietor-name {
+        margin-top: 25px;
+        padding-top: 20px;
+        border-top: 2px solid #c9a227;
+      }
+
+      .proprietor-name h3 {
+        color: #850d16;
+        font-size: 23px;
+      }
+
+      .proprietor-name span {
+        color: #777;
+        font-size: 15px;
+      }
+
+      .mission-vision {
+        background: #fff;
+      }
+
+      .mv-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+
+      .mv-card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 10px;
+        border-top: 5px solid #a10f1d;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      }
+
+      .mv-card h3 {
+        color: #850d16;
+        font-size: 25px;
+        margin-bottom: 18px;
+      }
+
+      .mv-card p {
+        color: #666;
+        font-size: 15px;
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .value-card {
+        text-align: center;
+        padding: 30px 20px;
+        border: 1px solid #eee;
+        border-radius: 8px;
+        transition: 0.3s;
+      }
+
+      .value-card:hover {
+        transform: translateY(-6px);
+        border-color: #a10f1d;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+      }
+
+      .value-card h3 {
+        color: #850d16;
+        margin-bottom: 12px;
+      }
+
+      .value-card p {
+        color: #666;
+        font-size: 14px;
+      }
+
+      .commitment {
+        background: #850d16;
+        color: white;
+        text-align: center;
+        padding: 75px 20px;
+      }
+
+      .commitment h2 {
+        font-size: 34px;
+        margin-bottom: 20px;
+      }
+
+      .commitment p {
+        max-width: 800px;
+        margin: auto;
+        color: #f3dddd;
+        font-size: 16px;
+      }
+
+      .developer-credit {
+        margin-top: 12px;
+        color: #ddd;
+        font-size: 14px;
+      }
+
+      .developer-credit strong {
+        color: #c9a227;
+      }
+
+      /* MOBILE RESPONSIVENESS */
+
+      @media (max-width: 768px) {
+        .about-intro,
+        .mv-grid,
+        .proprietor-container {
+          grid-template-columns: 1fr;
+        }
+
+        .values-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .page-banner h1 {
+          font-size: 34px;
+        }
+
+        .about-text h2 {
+          font-size: 28px;
+        }
+
+        .commitment h2 {
+          font-size: 27px;
+        }
+
+        .about-photo {
+          height: 280px;
+        }
+
+        .proprietor-photo {
+          height: 380px;
+          max-width: 350px;
+          margin: auto;
+        }
+
+        .proprietor-message h2 {
+          font-size: 27px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP CONTACT BAR -->
+
+    <div class="topbar">
+      <div class="container">
+        <p>United Whede Town Community, Lower Careysburg, Liberia</p>
+        <p>Call: 0777030064 | Email: matthewgtumeysr@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img
+            src="images/school-logo.png"
+            alt="Choice Christian Academy Logo"
+          />
+
+          <div>
+            <h2>CHOICE</h2>
+            <p>CHRISTIAN ACADEMY</p>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <nav id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="about.html" class="active">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="facilities.html">Facilities</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+      <h1>About Choice Christian Academy</h1>
+
+      <p>
+        Discover Who We Are, What We Believe, and the Difference We Aim to Make.
+      </p>
+
+      <div class="breadcrumb"><a href="index.html">Home</a> / About Us</div>
+    </section>
+
+    <!-- SCHOOL INTRODUCTION -->
+
+    <section class="section-padding">
+      <div class="container about-intro">
+        <div class="about-photo">
+          <img
+            src="images/school-building.jpg"
+            alt="Choice Christian Academy School Building"
+          />
+        </div>
+
+        <div class="about-text">
+          <span class="section-label">GET TO KNOW OUR SCHOOL</span>
+
+          <h2>Welcome to Choice Christian Academy</h2>
+
+          <p>
+            Choice Christian Academy is a private Christian school located in
+            United Whede Town Community, Lower Careysburg, Montserrado County,
+            Republic of Liberia.
+          </p>
+
+          <p>
+            We believe that education plays an important role in shaping the
+            future of every child. Our aim is to provide an educational
+            environment where students can develop their knowledge, abilities,
+            confidence, and character.
+          </p>
+
+          <p>
+            Through our educational programmes, we seek to encourage academic
+            growth, discipline, respect, responsibility, and positive values
+            that can guide students throughout their lives.
+          </p>
+
+          <p>
+            Our educational levels include Nursery, Kindergarten, Elementary,
+            and Junior High School.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE FROM THE PROPRIETOR -->
+
+    <section class="proprietor-section">
+      <div class="proprietor-container">
+        <!-- PROPRIETOR PHOTOGRAPH -->
+
+        <div class="proprietor-photo">
+          <img
+            src="images/proprietor.jpg"
+            alt="Matthew G. Tumeysr, Proprietor of Choice Christian Academy"
+          />
+        </div>
+
+        <!-- PROPRIETOR MESSAGE -->
+
+        <div class="proprietor-message">
+          <span class="section-label"> LEADERSHIP AND INSPIRATION </span>
+
+          <h2>Message from the Proprietor</h2>
+
+          <p>Welcome to Choice Christian Academy!</p>
+
+          <p>
+            It is my pleasure to welcome you to our school. At Choice Christian
+            Academy, we believe that education is the foundation for a brighter
+            future. Our vision is to provide quality education in a safe,
+            disciplined, and Christian-centered environment where every child is
+            encouraged to learn, grow, and achieve their full potential.
+          </p>
+
+          <p>
+            We are committed to nurturing students academically, morally,
+            socially, and spiritually through dedicated teaching, strong
+            Christian values, and a supportive learning environment.
+          </p>
+
+          <p>
+            We believe that every child has unique abilities and deserves the
+            opportunity to succeed. Together with our teachers, parents, and
+            community, we aim to prepare our students to become responsible,
+            respectful, confident, and productive members of society.
+          </p>
+
+          <p>
+            Thank you for trusting Choice Christian Academy with your children's
+            education. We look forward to growing together and building a
+            brighter future for the next generation.
+          </p>
+
+          <div class="proprietor-name">
+            <h3>Matthew G. Tumeysr</h3>
+            <span>Proprietor, Choice Christian Academy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION AND VISION -->
+
+    <section class="mission-vision section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">OUR PURPOSE AND DIRECTION</span>
+
+          <h2>Our Mission and Vision</h2>
+
+          <p>
+            The principles that guide our commitment to education and student
+            development.
+          </p>
+        </div>
+
+        <div class="mv-grid">
+          <div class="mv-card">
+            <h3>Our Mission</h3>
+
+            <p>
+              To provide quality education in a Christian-centered environment
+              that encourages academic excellence, develops good character,
+              promotes discipline, and inspires students to become responsible
+              individuals who positively contribute to their communities and
+              society.
+            </p>
+          </div>
+
+          <div class="mv-card">
+            <h3>Our Vision</h3>
+
+            <p>
+              To become a respected center of learning that nurtures
+              knowledgeable, confident, disciplined, and morally upright
+              individuals who are prepared to face future challenges, pursue
+              their dreams, and make meaningful contributions to the world.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE VALUES -->
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">WHAT WE STAND FOR</span>
+
+          <h2>Our Core Values</h2>
+
+          <p>
+            The values we encourage in our school community and educational
+            environment.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <h3>Christian Faith</h3>
+            <p>
+              Encouraging love, kindness, faith, compassion, and respect for
+              others.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Academic Excellence</h3>
+            <p>
+              Promoting hard work, commitment, knowledge, and continuous
+              learning.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Discipline</h3>
+            <p>
+              Encouraging self-control, responsibility, good behavior, and
+              respect.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Integrity</h3>
+            <p>
+              Promoting honesty, truthfulness, fairness, and strong moral
+              principles.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Respect</h3>
+            <p>
+              Building an environment where everyone is treated with dignity and
+              consideration.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Leadership</h3>
+            <p>
+              Inspiring students to become confident, responsible, and positive
+              leaders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOOL COMMITMENT -->
+
+    <section class="commitment">
+      <div class="container">
+        <span class="section-label" style="color: #e8c36a">
+          OUR COMMITMENT
+        </span>
+
+        <h2>Every Child Deserves the Opportunity to Succeed</h2>
+
+        <p>
+          At Choice Christian Academy, we believe that every child has unique
+          abilities and unlimited potential. We are committed to encouraging
+          learning, developing character, and inspiring students to work towards
+          a brighter future.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-about">
+          <h2>CHOICE CHRISTIAN ACADEMY</h2>
+
+          <p>
+            Inspiring young minds, building strong character, and preparing
+            children for brighter futures.
+          </p>
+
+          <strong>
+            Faith in God, Excellence in Education, Success for Life.
+          </strong>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="facilities.html">Facilities</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Information</h3>
+
+          <p>United Whede Town Community</p>
+          <p>Lower Careysburg, Montserrado County</p>
+          <p>Republic of Liberia</p>
+          <p>0777030064 / 0887014110</p>
+          <p>0778578921</p>
+          <p>matthewgtumeysr@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>
+          &copy; <span id="year"></span>
+          Choice Christian Academy. All Rights Reserved.
+        </p>
+
+        <p class="developer-credit">
+          Developed by <strong>Gabriel Tamba</strong>
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

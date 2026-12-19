@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Facilities | Choice Christian Academy</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+
+    <style>
+      .page-banner {
+        background: linear-gradient(135deg, #8b0000, #420000);
+        color: white;
+        text-align: center;
+        padding: 75px 20px;
+      }
+
+      .page-banner h1 {
+        font-size: 42px;
+        margin-bottom: 12px;
+      }
+
+      .intro {
+        max-width: 950px;
+        margin: auto;
+        padding: 55px 20px;
+        text-align: center;
+      }
+
+      .intro h2,
+      .facilities-section h2 {
+        color: #8b0000;
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      .intro p {
+        color: #555;
+        line-height: 1.8;
+      }
+
+      .facilities-section {
+        background: #f7f7f7;
+        padding: 60px 20px;
+      }
+
+      .facilities-container {
+        max-width: 1150px;
+        margin: auto;
+      }
+
+      .facilities-section h2 {
+        text-align: center;
+        margin-bottom: 35px;
+      }
+
+      .facilities-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+
+      .facility-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        border-bottom: 5px solid #c9a227;
+      }
+
+      /* FACILITY PHOTOGRAPHS */
+
+      .facility-photo {
+        width: 100%;
+        height: 230px;
+        overflow: hidden;
+        background: #eee;
+      }
+
+      .facility-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+      }
+
+      .facility-card:hover .facility-photo img {
+        transform: scale(1.05);
+      }
+
+      .facility-info {
+        padding: 25px;
+      }
+
+      .facility-info h3 {
+        color: #8b0000;
+        margin-bottom: 12px;
+        font-size: 22px;
+      }
+
+      .facility-info p {
+        color: #555;
+        line-height: 1.7;
+      }
+
+      .environment-section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 65px 20px;
+        text-align: center;
+      }
+
+      .environment-section h2 {
+        color: #8b0000;
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      .environment-section p {
+        color: #555;
+        line-height: 1.8;
+      }
+
+      .facilities-message {
+        background: #8b0000;
+        color: white;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .facilities-message h2 {
+        font-size: 30px;
+        margin-bottom: 18px;
+      }
+
+      .facilities-message p {
+        max-width: 850px;
+        margin: auto;
+        line-height: 1.8;
+      }
+
+      .developer-credit {
+        margin-top: 18px;
+        font-size: 14px;
+        color: #ddd;
+      }
+
+      .developer-credit strong {
+        color: #c9a227;
+      }
+
+      @media (max-width: 768px) {
+        .page-banner h1 {
+          font-size: 32px;
+        }
+
+        .facilities-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP CONTACT BAR -->
+
+    <div class="topbar">
+      <div class="container">
+        <span>📍 United Whede Town Community, Lower Careysburg, Liberia</span>
+        <span>📞 0777030064 / 0887014110 / 0778578921</span>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img
+            src="images/school-logo.png"
+            alt="Choice Christian Academy Logo"
+          />
+
+          <div>
+            <h2>CHOICE</h2>
+            <p>CHRISTIAN ACADEMY</p>
+          </div>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle">☰</button>
+
+        <nav id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="facilities.html" class="active">Facilities</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+      <h1>Our Facilities</h1>
+      <p>Creating an Environment for Learning, Growth and Development</p>
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+      <h2>Our Learning Environment</h2>
+
+      <p>
+        At Choice Christian Academy, we believe that a supportive learning
+        environment is important for students' academic and personal
+        development. We aim to provide an environment where students can learn,
+        develop their abilities and build positive relationships.
+      </p>
+    </section>
+
+    <!-- FACILITIES -->
+
+    <section class="facilities-section">
+      <div class="facilities-container">
+        <h2>Explore Our School Environment</h2>
+
+        <div class="facilities-grid">
+          <!-- SCHOOL BUILDING -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/school-building.jpg"
+                alt="Choice Christian Academy School Building"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>School Buildings</h3>
+              <p>
+                Discover the school environment where students come together to
+                learn and develop.
+              </p>
+            </div>
+          </div>
+
+          <!-- CLASSROOMS -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/classroom.jpg"
+                alt="Choice Christian Academy Classrooms"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>Classrooms</h3>
+              <p>
+                Learning spaces intended to support teaching, classroom
+                activities and student participation.
+              </p>
+            </div>
+          </div>
+
+          <!-- LEARNING ACTIVITIES -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/learning-activities.jpg"
+                alt="Students participating in learning activities"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>Learning Activities</h3>
+              <p>
+                Opportunities for students to participate in educational
+                activities and develop their knowledge and skills.
+              </p>
+            </div>
+          </div>
+
+          <!-- OUTDOOR ACTIVITIES -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/outdoor-activities.jpg"
+                alt="Choice Christian Academy Outdoor Activities"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>Outdoor Activities</h3>
+              <p>
+                A space to showcase students' outdoor experiences, recreation
+                and activities.
+              </p>
+            </div>
+          </div>
+
+          <!-- TEACHERS -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/teachers.jpg"
+                alt="Choice Christian Academy Teachers"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>Teaching and Guidance</h3>
+              <p>
+                Showcase the teachers and learning support available to students
+                at the academy.
+              </p>
+            </div>
+          </div>
+
+          <!-- SCHOOL ENVIRONMENT -->
+
+          <div class="facility-card">
+            <div class="facility-photo">
+              <img
+                src="images/school-environment.jpg"
+                alt="Choice Christian Academy School Environment"
+              />
+            </div>
+
+            <div class="facility-info">
+              <h3>School Environment</h3>
+              <p>
+                Show the surroundings and environment of Choice Christian
+                Academy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING ENVIRONMENT -->
+
+    <section class="environment-section">
+      <h2>Supporting Student Development</h2>
+
+      <p>
+        Our commitment is to encourage students to develop academically,
+        socially, morally and spiritually. We value an environment built around
+        faith, respect, discipline and the pursuit of excellence.
+      </p>
+    </section>
+
+    <!-- MESSAGE -->
+
+    <section class="facilities-message">
+      <h2>Welcome to Choice Christian Academy</h2>
+
+      <p>
+        We invite parents, guardians and visitors to learn more about our school
+        and the educational environment we are working to provide for our
+        students.
+      </p>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container">
+        <h3>CHOICE CHRISTIAN ACADEMY</h3>
+
+        <p>Faith in God, Excellence in Education, Success for Life.</p>
+
+        <p>
+          United Whede Town Community, Lower Careysburg, Montserrado County,
+          Liberia.
+        </p>
+
+        <p>Phone: 0777030064 / 0887014110 / 0778578921</p>
+
+        <p>Email: matthewgtumeysr@gmail.com</p>
+
+        <p>
+          © <span id="year"></span> Choice Christian Academy. All Rights
+          Reserved.
+        </p>
+
+        <p class="developer-credit">
+          Developed by <strong>Gabriel Tamba</strong>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

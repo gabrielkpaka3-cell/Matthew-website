@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Academics | Choice Christian Academy</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+
+    <style>
+      .page-banner {
+        background: linear-gradient(135deg, #8b0000, #420000);
+        color: white;
+        text-align: center;
+        padding: 75px 20px;
+      }
+
+      .page-banner h1 {
+        font-size: 42px;
+        margin-bottom: 12px;
+      }
+
+      .academics-intro {
+        max-width: 1000px;
+        margin: auto;
+        padding: 60px 20px 30px;
+        text-align: center;
+      }
+
+      .academics-intro h2 {
+        color: #8b0000;
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      .academics-intro p {
+        line-height: 1.8;
+        color: #555;
+      }
+
+      .academic-levels {
+        padding: 40px 20px 70px;
+        background: #f7f7f7;
+      }
+
+      .academic-levels h2 {
+        text-align: center;
+        color: #8b0000;
+        font-size: 30px;
+        margin-bottom: 35px;
+      }
+
+      .level-container {
+        max-width: 1150px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 25px;
+      }
+
+      .level-card {
+        background: white;
+        padding: 30px 22px;
+        border-radius: 10px;
+        text-align: center;
+        border-bottom: 5px solid #c9a227;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+      }
+
+      .level-card:hover {
+        transform: translateY(-7px);
+      }
+
+      .level-icon {
+        font-size: 45px;
+        margin-bottom: 15px;
+      }
+
+      .level-card h3 {
+        color: #8b0000;
+        margin-bottom: 15px;
+        font-size: 23px;
+      }
+
+      .level-card p {
+        color: #555;
+        line-height: 1.7;
+      }
+
+      .learning-section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 65px 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .learning-section h2 {
+        color: #8b0000;
+        font-size: 29px;
+        margin-bottom: 20px;
+      }
+
+      .learning-section p {
+        color: #555;
+        line-height: 1.8;
+        margin-bottom: 15px;
+      }
+
+      /* LEARNING ENVIRONMENT PHOTO */
+
+      .learning-photo {
+        width: 100%;
+        height: 350px;
+        overflow: hidden;
+        border-radius: 12px;
+        border-bottom: 5px solid #c9a227;
+        background: #eee;
+      }
+
+      .learning-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+      }
+
+      .learning-photo:hover img {
+        transform: scale(1.05);
+      }
+
+      .academic-values {
+        background: #8b0000;
+        color: white;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .academic-values h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      .academic-values p {
+        max-width: 850px;
+        margin: auto;
+        line-height: 1.8;
+      }
+
+      .developer-credit {
+        margin-top: 18px;
+        font-size: 14px;
+        color: #ddd;
+      }
+
+      .developer-credit strong {
+        color: #c9a227;
+      }
+
+      @media (max-width: 768px) {
+        .learning-section {
+          grid-template-columns: 1fr;
+        }
+
+        .page-banner h1 {
+          font-size: 32px;
+        }
+
+        .learning-photo {
+          height: 270px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP CONTACT BAR -->
+    <div class="topbar">
+      <div class="container">
+        <span>📍 United Whede Town Community, Lower Careysburg, Liberia</span>
+        <span>📞 0777030064 / 0887014110 / 0778578921</span>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img
+            src="images/school-logo.png"
+            alt="Choice Christian Academy Logo"
+          />
+
+          <div>
+            <h2>CHOICE</h2>
+            <p>CHRISTIAN ACADEMY</p>
+          </div>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle">☰</button>
+
+        <nav id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html" class="active">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="facilities.html">Facilities</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <h1>Our Academics</h1>
+      <p>Building Knowledge, Character and a Brighter Future</p>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="academics-intro">
+      <h2>Education for Every Stage of Growth</h2>
+
+      <p>
+        At Choice Christian Academy, we believe that education is the foundation
+        for a successful future. We are committed to providing students with
+        opportunities to develop their knowledge, skills, confidence and
+        character in a supportive Christian-centered learning environment.
+      </p>
+    </section>
+
+    <!-- ACADEMIC LEVELS -->
+    <section class="academic-levels">
+      <h2>Our Educational Levels</h2>
+
+      <div class="level-container">
+        <div class="level-card">
+          <div class="level-icon">🧸</div>
+          <h3>Nursery</h3>
+
+          <p>
+            An early learning environment that introduces young children to
+            basic learning experiences, social interaction and personal
+            development.
+          </p>
+        </div>
+
+        <div class="level-card">
+          <div class="level-icon">🎨</div>
+          <h3>Kindergarten</h3>
+
+          <p>
+            Helping children develop early literacy, numeracy, communication,
+            creativity and social skills through age-appropriate learning
+            activities.
+          </p>
+        </div>
+
+        <div class="level-card">
+          <div class="level-icon">📚</div>
+          <h3>Elementary</h3>
+
+          <p>
+            Building strong foundations in reading, writing, mathematics,
+            science and other important areas of learning.
+          </p>
+        </div>
+
+        <div class="level-card">
+          <div class="level-icon">🎓</div>
+          <h3>Junior High</h3>
+
+          <p>
+            Preparing students for higher levels of education through academic
+            development, critical thinking, responsibility and independent
+            learning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHING AND LEARNING -->
+    <section class="learning-section">
+      <div>
+        <h2>Teaching and Learning</h2>
+
+        <p>
+          We believe that every student deserves the opportunity to learn, grow
+          and discover their potential.
+        </p>
+
+        <p>
+          Our educational approach emphasizes academic development, discipline,
+          good character, creativity and the importance of Christian values.
+        </p>
+
+        <p>
+          We aim to encourage students to become confident learners who are
+          prepared to face future educational and life challenges.
+        </p>
+      </div>
+
+      <!-- ACTUAL CLASSROOM PHOTOGRAPH -->
+      <div class="learning-photo">
+        <img
+          src="images/classroom.jpg"
+          alt="Choice Christian Academy Learning Environment"
+        />
+      </div>
+    </section>
+
+    <!-- ACADEMIC VALUES -->
+    <section class="academic-values">
+      <h2>Learning with Purpose</h2>
+
+      <p>
+        At Choice Christian Academy, our goal is to encourage students to pursue
+        academic excellence while developing faith, discipline, respect, honesty
+        and responsibility.
+      </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <h3>CHOICE CHRISTIAN ACADEMY</h3>
+
+        <p>Faith in God, Excellence in Education, Success for Life.</p>
+
+        <p>
+          United Whede Town Community, Lower Careysburg, Montserrado County,
+          Liberia.
+        </p>
+
+        <p>Phone: 0777030064 / 0887014110 / 0778578921</p>
+
+        <p>Email: matthewgtumeysr@gmail.com</p>
+
+        <p>
+          © <span id="year"></span> Choice Christian Academy. All Rights
+          Reserved.
+        </p>
+
+        <p class="developer-credit">
+          Developed by <strong>Gabriel Tamba</strong>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

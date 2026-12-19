@@ -1,0 +1,20 @@
+ESLint Report
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\index.html
+  [1, 10] Parsing error: '>' expected. (null)
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\gallery.html
+  [1, 10] Parsing error: '>' expected. (null)
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\facilities.html
+  [1, 10] Parsing error: '>' expected. (null)
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\academics.html
+  [1, 10] Parsing error: '>' expected. (null)
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\admissions.html
+  [1, 10] Parsing error: '>' expected. (null)
+
+File: c:\Users\GABRIEL TAMBA\OneDrive\Desktop\CHOICE CHRISTIAN ACADEMY WEBSITE\about.html
+  [1, 10] Parsing error: '>' expected. (null)
+

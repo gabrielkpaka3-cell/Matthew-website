@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Admissions | Choice Christian Academy</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+
+    <style>
+      .page-banner {
+        background: linear-gradient(135deg, #8b0000, #420000);
+        color: white;
+        text-align: center;
+        padding: 75px 20px;
+      }
+
+      .page-banner h1 {
+        font-size: 42px;
+        margin-bottom: 12px;
+      }
+
+      .admission-intro {
+        max-width: 1100px;
+        margin: auto;
+        padding: 55px 20px;
+        text-align: center;
+      }
+
+      .admission-intro h2,
+      .admission-section h2 {
+        color: #8b0000;
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      .admission-intro p {
+        color: #555;
+        line-height: 1.8;
+        margin-bottom: 15px;
+      }
+
+      /* ADMISSIONS PHOTO */
+
+      .admission-photo {
+        width: 100%;
+        height: 380px;
+        margin-top: 30px;
+        overflow: hidden;
+        border-radius: 10px;
+        border-bottom: 5px solid #c9a227;
+        background: #f5eeee;
+      }
+
+      .admission-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .admission-section {
+        background: #f7f7f7;
+        padding: 60px 20px;
+      }
+
+      .admission-container {
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .admission-section h2 {
+        text-align: center;
+        margin-bottom: 35px;
+      }
+
+      .steps-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+      }
+
+      .step-card {
+        background: white;
+        padding: 30px 22px;
+        border-radius: 10px;
+        text-align: center;
+        border-bottom: 5px solid #c9a227;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+      }
+
+      .step-number {
+        background: #8b0000;
+        color: white;
+        width: 48px;
+        height: 48px;
+        line-height: 48px;
+        border-radius: 50%;
+        margin: 0 auto 18px;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .step-card h3 {
+        color: #8b0000;
+        margin-bottom: 12px;
+      }
+
+      .step-card p {
+        color: #555;
+        line-height: 1.7;
+      }
+
+      .levels-section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .levels-section h2 {
+        color: #8b0000;
+        margin-bottom: 25px;
+        font-size: 30px;
+      }
+
+      .levels-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .level-item {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-left: 5px solid #c9a227;
+        padding: 18px 28px;
+        border-radius: 7px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .admission-notice {
+        background: #fff8e5;
+        border-left: 5px solid #c9a227;
+        padding: 25px;
+        margin-top: 35px;
+        border-radius: 7px;
+        text-align: left;
+        color: #444;
+        line-height: 1.8;
+      }
+
+      /* CONTACT SECTION */
+
+      .contact-admission {
+        background: #8b0000;
+        color: white;
+        padding: 65px 20px;
+        text-align: center;
+      }
+
+      .contact-admission h2 {
+        font-size: 30px;
+        margin-bottom: 18px;
+      }
+
+      .contact-admission p {
+        line-height: 1.8;
+        margin-bottom: 20px;
+      }
+
+      .contact-admission a:not(.admission-button) {
+        color: white;
+        text-decoration: none;
+      }
+
+      .contact-admission a:not(.admission-button):hover {
+        color: #c9a227;
+        text-decoration: underline;
+      }
+
+      .admission-button {
+        display: inline-block;
+        background: #c9a227;
+        color: #222;
+        padding: 14px 28px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        margin: 10px 5px;
+        transition: 0.3s;
+      }
+
+      .admission-button:hover {
+        background: white;
+        color: #8b0000;
+      }
+
+      .developer-credit {
+        margin-top: 18px;
+        font-size: 14px;
+        color: #ddd;
+      }
+
+      .developer-credit strong {
+        color: #c9a227;
+      }
+
+      @media (max-width: 768px) {
+        .page-banner h1 {
+          font-size: 32px;
+        }
+
+        .admission-photo {
+          height: 260px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP CONTACT BAR -->
+    <div class="topbar">
+      <div class="container">
+        <span>📍 United Whede Town Community, Lower Careysburg, Liberia</span>
+        <span>📞 0777030064 / 0887014110 / 0778578921</span>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img
+            src="images/school-logo.png"
+            alt="Choice Christian Academy Logo"
+          />
+
+          <div>
+            <h2>CHOICE</h2>
+            <p>CHRISTIAN ACADEMY</p>
+          </div>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle">☰</button>
+
+        <nav id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html" class="active">Admissions</a>
+          <a href="facilities.html">Facilities</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <h1>Admissions</h1>
+      <p>Give Your Child the Opportunity to Learn, Grow and Succeed</p>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="admission-intro">
+      <h2>Welcome to Choice Christian Academy</h2>
+
+      <p>
+        We welcome parents and guardians who are interested in providing their
+        children with an educational experience in a supportive
+        Christian-centered environment.
+      </p>
+
+      <p>
+        Choice Christian Academy offers educational opportunities at Nursery,
+        Kindergarten, Elementary and Junior High levels. Parents and guardians
+        are encouraged to contact the school for information about enrollment.
+      </p>
+
+      <!-- SCHOOL PHOTOGRAPH -->
+      <div class="admission-photo">
+        <img
+          src="images/school-building.jpg"
+          alt="Choice Christian Academy School Building"
+        />
+      </div>
+    </section>
+
+    <!-- ADMISSION PROCESS -->
+    <section class="admission-section">
+      <div class="admission-container">
+        <h2>Admission Process</h2>
+
+        <div class="steps-container">
+          <div class="step-card">
+            <div class="step-number">1</div>
+
+            <h3>Contact the School</h3>
+
+            <p>
+              Contact the school to express your interest and request
+              information about admission.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+
+            <h3>Visit the School</h3>
+
+            <p>
+              Parents and guardians can visit the school to learn more about the
+              learning environment and available educational levels.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+
+            <h3>Request Admission Information</h3>
+
+            <p>
+              Obtain the admission application and confirm the documents and
+              requirements with the school.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">4</div>
+
+            <h3>Complete Enrollment</h3>
+
+            <p>
+              Follow the school's instructions to complete the enrollment
+              process.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATIONAL LEVELS -->
+    <section class="levels-section">
+      <h2>Available Educational Levels</h2>
+
+      <div class="levels-list">
+        <div class="level-item">Nursery</div>
+        <div class="level-item">Kindergarten</div>
+        <div class="level-item">Elementary</div>
+        <div class="level-item">Junior High</div>
+      </div>
+
+      <div class="admission-notice">
+        <h3>Important Information</h3>
+
+        <p>
+          Admission requirements, application forms, school fees, enrollment
+          dates and other admission details should be confirmed directly with
+          the school administration.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT FOR ADMISSION -->
+    <section class="contact-admission">
+      <h2>Interested in Enrolling Your Child?</h2>
+
+      <p>
+        We encourage parents and guardians to contact Choice Christian Academy
+        for further information about admissions.
+      </p>
+
+      <p>
+        <strong>School Phone Numbers:</strong><br />
+
+        <a href="tel:+231777030064">0777030064</a><br />
+        <a href="tel:+231887014110">0887014110</a><br />
+        <a href="tel:+231778578921">0778578921</a>
+      </p>
+
+      <p>
+        <strong>School Email:</strong><br />
+
+        <a href="mailto:matthewgtumeysr@gmail.com">
+          matthewgtumeysr@gmail.com
+        </a>
+      </p>
+
+      <a href="mailto:matthewgtumeysr@gmail.com" class="admission-button">
+        Contact Us by Email
+      </a>
+
+      <a href="tel:+231777030064" class="admission-button"> Call the School </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <h3>CHOICE CHRISTIAN ACADEMY</h3>
+
+        <p>Faith in God, Excellence in Education, Success for Life.</p>
+
+        <p>
+          United Whede Town Community, Lower Careysburg, Montserrado County,
+          Liberia.
+        </p>
+
+        <p>Phone: 0777030064 / 0887014110 / 0778578921</p>
+
+        <p>Email: matthewgtumeysr@gmail.com</p>
+
+        <p>
+          © <span id="year"></span> Choice Christian Academy. All Rights
+          Reserved.
+        </p>
+
+        <p class="developer-credit">
+          Developed by <strong>Gabriel Tamba</strong>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

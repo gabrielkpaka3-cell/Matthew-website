@@ -1,0 +1,472 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gallery | Choice Christian Academy</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      /* GALLERY CATEGORY SECTIONS */
+
+      .gallery-category {
+        margin-top: 55px;
+      }
+
+      .gallery-category h2 {
+        color: #8b0000;
+        font-size: 27px;
+        margin-bottom: 10px;
+        border-left: 5px solid #c9a227;
+        padding-left: 15px;
+      }
+
+      .gallery-category > p {
+        margin-bottom: 22px;
+        color: #666;
+      }
+
+      .category-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+
+      .category-gallery .gallery-item {
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .category-gallery .gallery-item:hover {
+        transform: translateY(-5px);
+      }
+
+      .category-gallery .gallery-item img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        display: block;
+        cursor: pointer;
+      }
+
+      .category-gallery .gallery-item h3 {
+        padding: 15px;
+        color: #8b0000;
+        font-size: 17px;
+      }
+
+      .gallery-placeholder {
+        height: 230px;
+        background: #f5f5f5;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .gallery-placeholder span {
+        font-size: 38px;
+        font-weight: bold;
+        color: #8b0000;
+      }
+
+      .gallery-placeholder p {
+        color: #777;
+        margin-top: 10px;
+      }
+
+      /* ENLARGED PHOTO VIEW */
+
+      .photo-viewer {
+        display: none;
+        position: fixed;
+        z-index: 9999;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.9);
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .photo-viewer img {
+        max-width: 95%;
+        max-height: 85vh;
+        object-fit: contain;
+        border-radius: 8px;
+      }
+
+      .photo-viewer button {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 40px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 600px) {
+        .category-gallery {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery-category h2 {
+          font-size: 23px;
+        }
+      }
+    </style>
+    &#x20; \
+  </head>
+
+  &#x20; \
+  <body>
+    \<!-- TOP CONTACT BAR -->
+
+    <div class="topbar">
+      <div class="container">
+        <p>
+          United Whede Town Community, Lower Careysburg, Montserrado County,
+          Liberia
+        </p>
+
+        <p>0777030064 / 0887014110 / 0778578921</p>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img
+            src="images/school-logo.png"
+            alt="Choice Christian Academy Logo"
+          />
+
+          <div>
+            <h2>CHOICE</h2>
+            <p>CHRISTIAN ACADEMY</p>
+          </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="facilities.html">Facilities</a>
+          <a href="gallery.html" class="active">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our School Gallery</h1>
+
+        <p>
+          Memories, Learning, Activities and Life at Choice Christian Academy
+        </p>
+      </div>
+    </section>
+
+    <!-- GALLERY INTRODUCTION -->
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Welcome to Our Gallery</h2>
+
+          <p>
+            Explore moments from Choice Christian Academy. Discover our school
+            building, classrooms, students, teachers, school activities and
+            special events.
+          </p>
+        </div>
+
+        <!-- 1. SCHOOL BUILDING -->
+
+        <div class="gallery-category">
+          <h2>Our School Building</h2>
+
+          <p>Take a look at our school environment and buildings.</p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/school-building.jpg"
+                alt="Choice Christian Academy School Building"
+              />
+
+              <h3>Our School Building</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. CLASSROOMS -->
+
+        <div class="gallery-category">
+          <h2>Our Classrooms</h2>
+
+          <p>Explore our classroom environment.</p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/classroom.jpg"
+                alt="Choice Christian Academy Classroom"
+              />
+
+              <h3>Our Classrooms</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. STUDENTS -->
+
+        <div class="gallery-category">
+          <h2>Our Students</h2>
+
+          <p>Discover moments of learning and student life.</p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/students.jpg"
+                alt="Choice Christian Academy Students"
+              />
+
+              <h3>Our Students</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. TEACHERS -->
+
+        <div class="gallery-category">
+          <h2>Our Teachers</h2>
+
+          <p>Meet the people who support teaching and learning.</p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/teachers.jpg"
+                alt="Choice Christian Academy Teachers"
+              />
+
+              <h3>Our Teachers</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. SCHOOL ACTIVITIES -->
+
+        <div class="gallery-category">
+          <h2>School Activities</h2>
+
+          <p>Memories from activities and learning experiences.</p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/activities.jpg"
+                alt="Choice Christian Academy School Activities"
+              />
+
+              <h3>School Activities</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. SCHOOL MEMORIES & SPECIAL EVENTS -->
+
+        <div class="gallery-category">
+          <h2>School Memories & Special Events</h2>
+
+          <p>
+            Special occasions, celebrations, graduation ceremonies and memorable
+            moments at our school.
+          </p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/school-events.jpg"
+                alt="Choice Christian Academy School Events"
+              />
+
+              <h3>School Events</h3>
+            </div>
+
+            <div class="gallery-item">
+              <img
+                src="images/graduation.jpg"
+                alt="Choice Christian Academy Graduation"
+              />
+
+              <h3>Graduation Ceremony</h3>
+            </div>
+
+            <div class="gallery-item">
+              <img
+                src="images/school-celebration.jpg"
+                alt="Choice Christian Academy School Celebration"
+              />
+
+              <h3>School Celebrations</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. SCHOOL MEMORIES -->
+
+        <div class="gallery-category">
+          <h2>School Memories</h2>
+
+          <p>
+            Cherished moments, friendships, learning experiences and
+            unforgettable memories from Choice Christian Academy.
+          </p>
+
+          <div class="category-gallery">
+            <div class="gallery-item">
+              <img
+                src="images/school-memories.jpg"
+                alt="School Memories at Choice Christian Academy"
+              />
+
+              <h3>Our School Memories</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOOL MESSAGE -->
+
+    <section class="section light-bg">
+      <div class="container text-center">
+        <h2>Learning Today, Leading Tomorrow</h2>
+
+        <p>
+          At Choice Christian Academy, every learning experience is an
+          opportunity to grow in knowledge, character, faith and responsibility.
+        </p>
+      </div>
+    </section>
+
+    <!-- PHOTO VIEWER -->
+
+    <div class="photo-viewer" id="photoViewer">
+      <button id="closeViewer" aria-label="Close photo viewer">&times;</button>
+
+      <img id="enlargedPhoto" src="" alt="Enlarged school photograph" />
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h3>CHOICE CHRISTIAN ACADEMY</h3>
+
+            <p>Faith in God, Excellence in Education, Success for Life.</p>
+          </div>
+
+          <div>
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="academics.html">Academics</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <div>
+            <h3>Contact Information</h3>
+
+            <p>United Whede Town Community, Lower Careysburg, Liberia</p>
+            <p>0777030064</p>
+            <p>0887014110</p>
+            <p>0778578921</p>
+            <p>matthewgtumeysr@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="year"></span>
+            Choice Christian Academy. All Rights Reserved.
+          </p>
+
+          <p class="developer-credit">
+            Developed by <strong>Gabriel Tamba</strong>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+    <script>
+      const photoViewer = document.getElementById("photoViewer");
+      const enlargedPhoto = document.getElementById("enlargedPhoto");
+      const closeViewer = document.getElementById("closeViewer");
+
+      // OPEN ENLARGED PHOTO
+
+      document.querySelectorAll(".category-gallery img").forEach((photo) => {
+        photo.addEventListener("click", function () {
+          enlargedPhoto.src = this.src;
+          photoViewer.style.display = "flex";
+        });
+      });
+
+      // CLOSE PHOTO VIEWER
+
+      function closePhotoViewer() {
+        photoViewer.style.display = "none";
+        enlargedPhoto.src = "";
+      }
+
+      closeViewer.addEventListener("click", closePhotoViewer);
+
+      photoViewer.addEventListener("click", function (event) {
+        if (event.target === photoViewer) {
+          closePhotoViewer();
+        }
+      });
+
+      // CLOSE USING ESCAPE KEY
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closePhotoViewer();
+        }
+      });
+    </script>
+    ``` &#x20; \
+  </body>
+  \
+</html>
